@@ -1,0 +1,7 @@
+{
+  "name": "VoterVision AI",
+  "description": "A comprehensive election dashboard featuring real-time analysis, candidate comparisons, and AI-powered insights using Gemini Search Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
